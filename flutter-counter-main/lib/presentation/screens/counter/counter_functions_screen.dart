@@ -41,8 +41,8 @@ class _CounterFunctionsScreenState extends State<CounterFunctionsScreen> {
               CustomTextRed(cadena: '$clickCounter', tamano: 100,),
               CustomTextRed(cadena: 'Click${clickCounter == 1 ? '' : 's'}', tamano: 25),
 
-              Text('Click${clickCounter == 1 ? '' : 's'}',
-                  style: const TextStyle(fontSize: 25))
+              //Text('Click${clickCounter == 1 ? '' : 's'}',
+                //  style: const TextStyle(fontSize: 25))
 
               // if( clickCounter == 1 )
               //   const Text('Click', style: TextStyle(fontSize: 25)),
