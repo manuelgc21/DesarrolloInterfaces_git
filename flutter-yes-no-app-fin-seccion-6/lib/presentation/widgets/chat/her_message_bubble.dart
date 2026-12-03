@@ -39,14 +39,15 @@ class _ImageBubble extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.of(context).size;
+    final size = MediaQuery.of(context).size; // Tamaño de pantalla
 
     return ClipRRect(
         borderRadius: BorderRadius.circular(20),
         child: Image.network(
-          imageUrl,
-          width: size.width * 0.7,
-          height: 150,
+          'https://yesno.wtf/assets/no/2-101be1e3d8a0ed407c4e3c001ef8fa66.gif',
+           webHtmlElementStrategy: WebHtmlElementStrategy.prefer,
+          width: size.width * 0.5,
+          height: size.height * 0.28,
           fit: BoxFit.cover,
           loadingBuilder: (context, child, loadingProgress) {
             if (loadingProgress == null) return child;
